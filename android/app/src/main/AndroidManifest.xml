@@ -3,6 +3,8 @@
         android:label="maps"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
+         <meta-data android:name="com.google.android.geo.API_KEY"
+               android:value="AIzaSyAY-S9RQ-8bvWmB9Kizs1zEAMrKEB8-jHo"/>
         <activity
             android:name=".MainActivity"
             android:exported="true"
